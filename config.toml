@@ -68,3 +68,8 @@ url = "@/_index.md"
 name = "Blog"
 name_se = "Blog"
 url = "@/blog/_index.md"
+
+[[extra.main_menu]]
+name = "gpg"
+name_se = "gpg"
+url = "@/gpg.md"
