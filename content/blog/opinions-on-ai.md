@@ -17,13 +17,13 @@ And yet, most of us are conditioned to deploy these tools in our everyday work.
 They nestle their way into government bodies and private companies alike, solidifying themselves as core infrastructure of society even if they turn out to be [useless in a large number of cases](https://www.tomshardware.com/tech-industry/artificial-intelligence/95-percent-of-generative-ai-implementations-in-enterprise-have-no-measurable-impact-on-p-and-l-says-mit-flawed-integration-key-reason-why-ai-projects-underperform).
 But limiting the discourse to case studies is naive at best and predatory at worst.
 It's a lost cause riddled with counter-examples from both sides, and it inevitably leads to reactionary thinking as opposed to dialectical analysis.
-The point is to make you relient on the technology, not because you need it but because it is soon part of the norm for what makes a productive citizen.
+The point is to make you reliant on the technology, not because you need it but because it is soon part of the norm for what makes a productive citizen.
 As soon as you let it shape the way you think, it becomes an extension of yourself.
 Let a machine do the thinking but operate it, shifting the worker's power into the hands of the owners one prompt at a time.
 It does not have a purpose but you will give it one, fulfilling the prophecy of the [Techno-Optimist manifesto](https://en.wikipedia.org/wiki/Techno-Optimist_Manifesto).
 [The medium is the message](https://en.wikipedia.org/wiki/The_medium_is_the_message).
 
-And the free market we find ourselves in is bizare.
+And the free market we find ourselves in is bizarre.
 These companies keep burning money while wasting a fuckton of energy & water.
 And somehow, the LLM owners still struggle achieve their entire raison d'être: to turn a profit for their shareholders.
 But due to investor's hype, NVidia's evaluation would currently make it the 3rd largest economy in the world (looking at nominal GDP).
