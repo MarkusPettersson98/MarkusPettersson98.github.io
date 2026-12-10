@@ -1,0 +1,5 @@
+[files]
+extend-exclude = ["*.js", "*.json", "/static", "/content/workshop", "/content/gpg.md", "/content/gpg.se.md"]
+
+[default.extend-words]
+raison = "raison"
