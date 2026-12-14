@@ -1,9 +1,9 @@
 +++
 +++
-🏳️‍⚧️ 🏳️‍🌈 🇵🇸 <img src="/antifascist-action.png" style="display: inline; position: relative; height: 18px; width: 18px; top: 4px;" alt="icon">
+Software engineer working on open source software with a focus on systems programming, network protocols & privacy-enhancing technologies. Notable projects include a [WireGuard implementation in Rust](https://github.com/mullvad/gotatun).
 
-Socialist, Anti-fascist, activist & free software advocate. 
+Socialist, anti-fascist, human rights activist & free software advocate.
 
-Software engineer working on open source software with a focus on privacy, notably a [WireGuard implementation written in Rust](https://github.com/mullvad/gotatun).
+Please donate money to [Ingen människa är illegal](https://www.ingenillegal.org/goteborg/stod-oss) or similar causes. Get organized.
 
-[contact me](/gpg).
+[How to contact me](/gpg).
